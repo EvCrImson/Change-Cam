@@ -1,0 +1,8 @@
+module Change_Cam
+export 254.254
+typeinfo appChange_Cam.qmltypes
+prefer :/qt/qml/Change_Cam/
+Main 254.0 Main.qml
+Content 254.0 Content.qml
+depends QtQuick
+
