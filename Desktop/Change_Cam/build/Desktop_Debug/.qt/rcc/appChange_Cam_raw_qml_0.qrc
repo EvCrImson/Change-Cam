@@ -1,7 +1,0 @@
-<RCC>
-  <qresource prefix="/qt/qml/Change_Cam/">
-    <file alias="Main.qml">/home/lying/Projects/change-cam/Desktop/Change_Cam/Main.qml</file>
-    <file alias="Content.qml">/home/lying/Projects/change-cam/Desktop/Change_Cam/Content.qml</file>
-  </qresource>
-</RCC>
-

@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "Content",
+            "lineNumber": 6,
+            "object": true,
+            "qualifiedClassName": "Content",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QAbstractItemModel"
+                }
+            ]
+        }
+    ],
+    "inputFile": "content.h",
+    "outputRevision": 69
+}

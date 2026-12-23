@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/Desktop">/home/lying/Projects/Change-Cam/Desktop/build/Desktop_Debug/Desktop</file>
+
+  </qresource>
+</RCC>

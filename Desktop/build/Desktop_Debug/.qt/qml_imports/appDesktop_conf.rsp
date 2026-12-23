@@ -1,0 +1,14 @@
+-rootPath
+/home/lying/Projects/Change-Cam/Desktop
+-cmake-output
+-output-file
+/home/lying/Projects/Change-Cam/Desktop/build/Desktop_Debug/.qt/qml_imports/appDesktop_conf.cmake
+-importPath
+/home/lying/Projects/Change-Cam/Desktop/build/Desktop_Debug
+-importPath
+/home/lying/Projects/Change-Cam/Desktop/build/Desktop_Debug/Desktop
+-importPath
+/usr/lib/qt6/qml
+-qrcFiles
+/home/lying/Projects/Change-Cam/Desktop/build/Desktop_Debug/.qt/rcc/qmake_Desktop.qrc
+/home/lying/Projects/Change-Cam/Desktop/build/Desktop_Debug/.qt/rcc/appDesktop_raw_qml_0.qrc
